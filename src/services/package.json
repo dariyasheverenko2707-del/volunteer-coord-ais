@@ -1,0 +1,19 @@
+{
+  "name": "volunteer-coord-ais",
+  "version": "1.0.0",
+  "description": "REST API и UNIT-тесты для АИС координации волонтерской помощи",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.5",
+    "typescript": "^5.5.2"
+  }
+}
